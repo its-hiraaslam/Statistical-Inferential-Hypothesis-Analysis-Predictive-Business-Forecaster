@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="222" viewBox="0 0 1000 222" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A2A2E"/><stop offset="1" stop-color="#14575A"/></linearGradient><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 z" fill="#5B6B6E"/></marker><marker id="at" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 z" fill="#2EC4B6"/></marker></defs>
+<rect width="1000" height="222" rx="14" fill="#FFFFFF"/>
+<rect x="8" y="8" width="312" height="206" rx="14" fill="#F3F8F8" stroke="#E5E9EA" stroke-width="1.5"/>
+<rect x="8" y="8" width="6" height="206" rx="3" fill="#2EC4B6"/>
+<text x="30" y="36" font-size="15" fill="#0E3B3F" font-weight="bold" text-anchor="start" >ANOVA</text>
+<text x="30" y="54" font-size="11.5" fill="#5B6B6E" font-weight="normal" text-anchor="start" >Revenue by region</text>
+<text x="30" y="104" font-size="30" fill="#14575A" font-weight="bold" text-anchor="start" >p = 0.5614</text>
+<text x="30" y="126" font-size="12" fill="#5B6B6E" font-weight="normal" text-anchor="start" >F = 0.6846</text>
+<rect x="30" y="140" width="129" height="24" rx="12" fill="#E5E9EA"/>
+<text x="94.5" y="156.5" font-size="11.5" fill="#0E3B3F" font-weight="bold" text-anchor="middle" >Not significant</text>
+<text x="30" y="186" font-size="11.5" fill="#5B6B6E" font-weight="normal" text-anchor="start" >No statistically significant revenue</text>
+<text x="30" y="201" font-size="11.5" fill="#5B6B6E" font-weight="normal" text-anchor="start" >difference across the 4 regions.</text>
+<rect x="340" y="8" width="312" height="206" rx="14" fill="#F3F8F8" stroke="#E5E9EA" stroke-width="1.5"/>
+<rect x="340" y="8" width="6" height="206" rx="3" fill="#2EC4B6"/>
+<text x="362" y="36" font-size="15" fill="#0E3B3F" font-weight="bold" text-anchor="start" >Chi-Square</text>
+<text x="362" y="54" font-size="11.5" fill="#5B6B6E" font-weight="normal" text-anchor="start" >Product category vs payment method</text>
+<text x="362" y="104" font-size="30" fill="#14575A" font-weight="bold" text-anchor="start" >p = 0.3414</text>
+<text x="362" y="126" font-size="12" fill="#5B6B6E" font-weight="normal" text-anchor="start" >chi2 = 6.7831  |  dof = 6</text>
+<rect x="362" y="140" width="101" height="24" rx="12" fill="#E5E9EA"/>
+<text x="412.5" y="156.5" font-size="11.5" fill="#0E3B3F" font-weight="bold" text-anchor="middle" >Independent</text>
+<text x="362" y="186" font-size="11.5" fill="#5B6B6E" font-weight="normal" text-anchor="start" >Category and payment method show no</text>
+<text x="362" y="201" font-size="11.5" fill="#5B6B6E" font-weight="normal" text-anchor="start" >significant relationship.</text>
+<rect x="672" y="8" width="312" height="206" rx="14" fill="#F3F8F8" stroke="#E5E9EA" stroke-width="1.5"/>
+<rect x="672" y="8" width="6" height="206" rx="3" fill="#2EC4B6"/>
+<text x="694" y="36" font-size="15" fill="#0E3B3F" font-weight="bold" text-anchor="start" >T-Test (A/B)</text>
+<text x="694" y="54" font-size="11.5" fill="#5B6B6E" font-weight="normal" text-anchor="start" >Discounted vs non-discounted orders</text>
+<text x="694" y="104" font-size="30" fill="#14575A" font-weight="bold" text-anchor="start" >p = 0.1296</text>
+<text x="694" y="126" font-size="12" fill="#5B6B6E" font-weight="normal" text-anchor="start" >$1,019.48 vs $1,201.28</text>
+<rect x="694" y="140" width="129" height="24" rx="12" fill="#E5E9EA"/>
+<text x="758.5" y="156.5" font-size="11.5" fill="#0E3B3F" font-weight="bold" text-anchor="middle" >Not significant</text>
+<text x="694" y="186" font-size="11.5" fill="#5B6B6E" font-weight="normal" text-anchor="start" >Discounted orders do not earn significantly</text>
+<text x="694" y="201" font-size="11.5" fill="#5B6B6E" font-weight="normal" text-anchor="start" >different revenue.</text>
+</svg>

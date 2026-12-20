@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A2A2E"/><stop offset="1" stop-color="#14575A"/></linearGradient><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 z" fill="#5B6B6E"/></marker><marker id="at" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 z" fill="#2EC4B6"/></marker></defs>
+<rect width="1000" height="400" rx="14" fill="#FFFFFF"/>
+<text x="8" y="24" font-size="16" fill="#0E3B3F" font-weight="bold" text-anchor="start" >Hypothesis &amp; Analysis Workflow</text>
+<line x1="8" y1="34" x2="992" y2="34" stroke="#2EC4B6" stroke-width="2"/>
+<rect x="8" y="150" width="140" height="90" rx="10" fill="#0E3B3F" stroke="#0E3B3F" stroke-width="1.8"/>
+<text x="78.0" y="191.0" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Load &amp; Clean Dataset</text>
+<text x="78.0" y="207.0" font-size="12" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >(Pandas)</text>
+<rect x="178" y="150" width="140" height="90" rx="10" fill="#F3F8F8" stroke="#0E3B3F" stroke-width="1.8"/>
+<text x="248.0" y="191.0" font-size="12" fill="#0E3B3F" font-weight="bold" text-anchor="middle" >Set Significance Level</text>
+<text x="248.0" y="207.0" font-size="12" fill="#0E3B3F" font-weight="normal" text-anchor="middle" >alpha = 0.05</text>
+<line x1="148" y1="195" x2="177" y2="195" stroke="#5B6B6E" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="366" y="64" width="250" height="70" rx="10" fill="#F3F8F8" stroke="#2EC4B6" stroke-width="2"/>
+<text x="491.0" y="95.0" font-size="12" fill="#0E3B3F" font-weight="bold" text-anchor="middle" >Regional Revenue Comparison —</text>
+<text x="491.0" y="111.0" font-size="12" fill="#0E3B3F" font-weight="normal" text-anchor="middle" >ANOVA (SciPy)</text>
+<line x1="318" y1="195" x2="365" y2="99" stroke="#5B6B6E" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="366" y="160" width="250" height="70" rx="10" fill="#F3F8F8" stroke="#2EC4B6" stroke-width="2"/>
+<text x="491.0" y="191.0" font-size="12" fill="#0E3B3F" font-weight="bold" text-anchor="middle" >Category vs Payment Association —</text>
+<text x="491.0" y="207.0" font-size="12" fill="#0E3B3F" font-weight="normal" text-anchor="middle" >Chi-Square (SciPy)</text>
+<line x1="318" y1="195" x2="365" y2="195" stroke="#5B6B6E" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="366" y="256" width="250" height="70" rx="10" fill="#F3F8F8" stroke="#2EC4B6" stroke-width="2"/>
+<text x="491.0" y="287.0" font-size="12" fill="#0E3B3F" font-weight="bold" text-anchor="middle" >Discount Impact (A/B Test) —</text>
+<text x="491.0" y="303.0" font-size="12" fill="#0E3B3F" font-weight="normal" text-anchor="middle" >T-Test (SciPy)</text>
+<line x1="318" y1="195" x2="365" y2="291" stroke="#5B6B6E" stroke-width="1.8" marker-end="url(#a)"/>
+<polygon points="706,133 768,195 706,257 644,195" fill="#FFFFFF" stroke="#14575A" stroke-width="2.2"/>
+<text x="706" y="192" font-size="12" fill="#0E3B3F" font-weight="bold" text-anchor="middle" >p-value</text>
+<text x="706" y="208" font-size="12" fill="#0E3B3F" font-weight="bold" text-anchor="middle" >&lt; 0.05 ?</text>
+<line x1="616" y1="99" x2="644" y2="195" stroke="#5B6B6E" stroke-width="1.6"/>
+<line x1="616" y1="195" x2="644" y2="195" stroke="#5B6B6E" stroke-width="1.6"/>
+<line x1="616" y1="291" x2="644" y2="195" stroke="#5B6B6E" stroke-width="1.6"/>
+<line x1="636" y1="195" x2="643" y2="195" stroke="#5B6B6E" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="800" y="64" width="192" height="76" rx="10" fill="#FFFFFF" stroke="#9AA5A8" stroke-width="1.6"/>
+<text x="896.0" y="98.0" font-size="12" fill="#5B6B6E" font-weight="bold" text-anchor="middle" >Significant</text>
+<text x="896.0" y="114.0" font-size="12" fill="#5B6B6E" font-weight="normal" text-anchor="middle" >act on the difference</text>
+<text x="896" y="156" font-size="10.5" fill="#9AA5A8" font-weight="normal" text-anchor="middle" >not triggered by any test</text>
+<rect x="800" y="186" width="192" height="76" rx="10" fill="#2EC4B6" stroke="#2EC4B6" stroke-width="1.8"/>
+<text x="896.0" y="220.0" font-size="12" fill="#0A2A2E" font-weight="bold" text-anchor="middle" >Not significant</text>
+<text x="896.0" y="236.0" font-size="12" fill="#0A2A2E" font-weight="normal" text-anchor="middle" >keep current strategy</text>
+<text x="896" y="278" font-size="10.5" fill="#5B6B6E" font-weight="bold" text-anchor="middle" >result of all 3 tests</text>
+<line x1="768" y1="165" x2="800" y2="102" stroke="#9AA5A8" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<line x1="768" y1="205" x2="800" y2="224" stroke="#2EC4B6" stroke-width="1.8" marker-end="url(#at)"/>
+<rect x="800" y="316" width="192" height="64" rx="10" fill="#0E3B3F" stroke="#0E3B3F" stroke-width="1.8"/>
+<text x="896.0" y="344.0" font-size="11" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Business Recommendations</text>
+<text x="896.0" y="360.0" font-size="11" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >budgets, payments, A/B test</text>
+<line x1="896" y1="262" x2="896" y2="315" stroke="#2EC4B6" stroke-width="1.8" marker-end="url(#at)"/>
+<text x="8" y="392" font-size="11.5" fill="#5B6B6E" font-weight="normal" text-anchor="start" >Each test is read against the same rule: p-value below 0.05 means a significant difference.</text>
+</svg>

@@ -1,0 +1,10 @@
+# Libraries imported in sales_forecasting_analysis.ipynb
+pandas>=2.2   # resample('ME') needs pandas 2.2 or newer
+numpy
+matplotlib
+seaborn
+scipy
+statsmodels
+scikit-learn
+# To open and run the notebook
+notebook
